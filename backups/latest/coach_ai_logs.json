@@ -880,5 +880,19 @@
     "prompt": "Come contrastare i templari che fanno un sacco di fortezze?",
     "reply": "Ah, Kani, il classico problema dei Templari! 🏰 Se vedi che l'avversario sta costruendo un muro di fortezze, non entrare in panico: è una strategia difensiva per proteggere le sue risorse e le sue unità pesanti, ma ha dei punti deboli fatali.\n\nEcco come smontare questa strategia:\n\n1. **Non attaccare le fortezze direttamente con unità leggere**: I tuoi archieri o cavalieri leggeri moriranno contro le mura e le unità pesanti al loro interno. Le fortezze dei Templari sono spesso posizionate per coprire le vie di accesso alle risorse.\n2. **Usa l'assedio o le unità anti-struttura**: Se sei in Castle Age o Imperial Age, porta con te un **Catapulta** o un **Bombardiere** (se disponibile per la tua civ) per distruggere le fortezze una alla volta. Ricorda: le fortezze costano risorse e tempo; distruggendole, rallenti la macro dell'avversario.\n3. **Attacca i punti ciechi**: Le fortezze sono fisse. Sfrutta la mobilità delle tue unità per aggirarle. Se i Templari hanno concentrato la difesa su un ",
     "created_at": "2026-10-13T16:38:27.591+00:00"
+  },
+  {
+    "id": "d7655e6f-d419-4696-b303-bf8fec21be83",
+    "user_nickname": "Fabio Cuva",
+    "prompt": "Qual è la ripartizione ideale dei villi per iniziare la partita (Cibo/Legna/Oro)?",
+    "reply": "Ottima domanda, Fabio Cuva! La macro è la base di tutto. Per un'apertura solida e bilanciata nella **Dark Age**, la ripartizione classica e più sicura è **4 Cibo / 2 Legna / 1 Oro** (o 3/3/1 se vuoi spingere leggermente più verso la Feudale). \n\nPerché questa split? \n1. **4 Cibo**: Ti permette di mantenere una crescita costante senza saturare il limite di cibo, garantendo che i tuoi Villi non restino mai inattivi.\n2. **2 Legna**: Essenziale per costruire il Castello (Castle) e le prime unità. Non ne serve di più all'inizio.\n3. **1 Oro**: Serve solo per comprare le prime unità di attacco o difesa (come le Guardie o i Lanciatori) e per eventuali upgrade. Non serve più oro in Dark Age se non stai facendo un All-In estremo.\n\n**Consiglio Tattico**: Non fissarti troppo con i numeri assoluti, ma con il *flow*. Se vedi che la tua economia è in surplus, sposta un Villo dal Cibo alla Legna per accelerare la transizione alla Feudal Age. Ricorda: in Gold Rank, chi arriva prima alla Feudale con un b",
+    "created_at": "2026-12-04T23:11:14.852+00:00"
+  },
+  {
+    "id": "350f1d9e-dc16-40ac-8c4d-689de2335b24",
+    "user_nickname": "Fabio Cuva",
+    "prompt": "In quali matchup conviene passare a 2 TC e a quale minutaggio ideale?",
+    "reply": "Ottima domanda, Fabio! Passare a due TC (Town Center) è la mossa definitiva per snowballare l'economia, ma il timing è tutto. Ecco la strategia da Pro:\n\n1. **Quando farlo?**\n   - **Matchup Economici (vs. Civiltà lente o con poca pressione):** Se giochi contro civiltà come i **Maliani** (che hanno un'apertura più lenta) o se stai dominando la mappa, puoi passare al secondo TC già in **Feudal Age** (intorno ai 4:30-5:00). Questo ti dà un vantaggio economico enorme per arrivare prima in Castle Age.\n   - **Matchup Aggressivi (vs. Mongoli, Dinastia Jin, HRE):** Qui devi essere più cauto. Se l'avversario sta facendo un All-In o un harassment pesante, il secondo TC è un rischio. Aspetta di aver consolidato la tua difesa in **Castle Age** (intorno ai 7:00-7:30) prima di investire in un secondo TC. La sicurezza prima della velocità!\n\n2. **Minutaggio Ideale:**\n   - **Aggressivo:** 5:00 - 5:30 (solo se hai il map control totale).\n   - **Standard/Equilibrato:** 7:00 - 7:30 (dopo aver raggiunto la ",
+    "created_at": "2026-12-04T23:12:40.394+00:00"
   }
 ]
