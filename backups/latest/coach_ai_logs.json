@@ -894,5 +894,12 @@
     "prompt": "In quali matchup conviene passare a 2 TC e a quale minutaggio ideale?",
     "reply": "Ottima domanda, Fabio! Passare a due TC (Town Center) è la mossa definitiva per snowballare l'economia, ma il timing è tutto. Ecco la strategia da Pro:\n\n1. **Quando farlo?**\n   - **Matchup Economici (vs. Civiltà lente o con poca pressione):** Se giochi contro civiltà come i **Maliani** (che hanno un'apertura più lenta) o se stai dominando la mappa, puoi passare al secondo TC già in **Feudal Age** (intorno ai 4:30-5:00). Questo ti dà un vantaggio economico enorme per arrivare prima in Castle Age.\n   - **Matchup Aggressivi (vs. Mongoli, Dinastia Jin, HRE):** Qui devi essere più cauto. Se l'avversario sta facendo un All-In o un harassment pesante, il secondo TC è un rischio. Aspetta di aver consolidato la tua difesa in **Castle Age** (intorno ai 7:00-7:30) prima di investire in un secondo TC. La sicurezza prima della velocità!\n\n2. **Minutaggio Ideale:**\n   - **Aggressivo:** 5:00 - 5:30 (solo se hai il map control totale).\n   - **Standard/Equilibrato:** 7:00 - 7:30 (dopo aver raggiunto la ",
     "created_at": "2026-12-04T23:12:40.394+00:00"
+  },
+  {
+    "id": "830d9b28-33ee-4abe-bda3-cdfd90a82b30",
+    "user_nickname": "Saverio Carotti",
+    "prompt": "Qual è la tabella completa dei counter delle unità in AoE4?",
+    "reply": "Ehi Saverio! Ottima domanda, ma attenzione: in AoE4 non esiste una singola 'tabella matematica' universale come in altri RTS, perché il matchup dipende dall'età, dalla mappa e dal micro. Tuttavia, ecco i **principi fondamentali di counter** che devi conoscere a memoria per non farti massacrare:\n\n1. **Cavalleria vs Fanteria**: La cavalleria (Cavalieri, Lancieri) ha un bonus enorme contro la fanteria leggera. Se vedi un'armata di Arqueri o Picchieri, rispondi con Cavalleria.\n2. **Fanteria vs Cavalleria**: I Lancieri (Hussars) e i Picchieri (Militia/Spearmen) sono i counter naturali della cavalleria. I Lancieri sono veloci e letali contro i Cavalieri.\n3. **Archer vs Cavalleria**: Gli Arqueri (Archer, Crossbowman) sono il counter economico e versatile contro la cavalleria, specialmente se posizionati bene (kiting).\n4. **Unità Pesanti vs Leggere**: Le unità pesanti (es. Cavalieri Pesanti, Arqueri Pesanti) hanno più HP e danno, quindi vincono 1v1 contro le loro controparti leggere, ma costan",
+    "created_at": "2026-12-12T16:07:47.333+00:00"
   }
 ]
