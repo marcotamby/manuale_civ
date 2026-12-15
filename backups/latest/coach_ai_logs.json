@@ -901,5 +901,12 @@
     "prompt": "Qual è la tabella completa dei counter delle unità in AoE4?",
     "reply": "Ehi Saverio! Ottima domanda, ma attenzione: in AoE4 non esiste una singola 'tabella matematica' universale come in altri RTS, perché il matchup dipende dall'età, dalla mappa e dal micro. Tuttavia, ecco i **principi fondamentali di counter** che devi conoscere a memoria per non farti massacrare:\n\n1. **Cavalleria vs Fanteria**: La cavalleria (Cavalieri, Lancieri) ha un bonus enorme contro la fanteria leggera. Se vedi un'armata di Arqueri o Picchieri, rispondi con Cavalleria.\n2. **Fanteria vs Cavalleria**: I Lancieri (Hussars) e i Picchieri (Militia/Spearmen) sono i counter naturali della cavalleria. I Lancieri sono veloci e letali contro i Cavalieri.\n3. **Archer vs Cavalleria**: Gli Arqueri (Archer, Crossbowman) sono il counter economico e versatile contro la cavalleria, specialmente se posizionati bene (kiting).\n4. **Unità Pesanti vs Leggere**: Le unità pesanti (es. Cavalieri Pesanti, Arqueri Pesanti) hanno più HP e danno, quindi vincono 1v1 contro le loro controparti leggere, ma costan",
     "created_at": "2026-12-12T16:07:47.333+00:00"
+  },
+  {
+    "id": "88cb635b-bcaf-43b5-9498-d0dc7b0eb747",
+    "user_nickname": "Enrico Staffilano",
+    "prompt": "Vorrei che analizzassi il mio profilo AoE4World!",
+    "reply": "Ehi **Enrico Staffilano**! 🎮 Che emozione, vuoi che ti faccia un'analisi a 360 gradi del tuo profilo? Sono pronto a smontare la tua macro, il tuo micro e i tuoi matchup per farti salire di rank come un razzo! 🚀\n\nPerò, per non inventare dati a caso (e io sono un coach serio, non un indovino!), ho bisogno che tu mi dia il **link esatto** del tuo profilo su AoE4World (es. `https://aoe4world.com/players/...`) oppure il tuo **username esatto** in gioco.\n\nAppena me lo dai, ti dico subito:\n1. Il tuo rank attuale e l'elo.\n2. Le tue civiltà più forti (e quelle da evitare!).\n3. Gli errori ricorrenti da correggere.\n\nIncolla pure i dati qui sotto, sono tutto orecchi! 👂",
+    "created_at": "2026-12-15T19:11:24.19+00:00"
   }
 ]
