@@ -908,5 +908,33 @@
     "prompt": "Vorrei che analizzassi il mio profilo AoE4World!",
     "reply": "Ehi **Enrico Staffilano**! 🎮 Che emozione, vuoi che ti faccia un'analisi a 360 gradi del tuo profilo? Sono pronto a smontare la tua macro, il tuo micro e i tuoi matchup per farti salire di rank come un razzo! 🚀\n\nPerò, per non inventare dati a caso (e io sono un coach serio, non un indovino!), ho bisogno che tu mi dia il **link esatto** del tuo profilo su AoE4World (es. `https://aoe4world.com/players/...`) oppure il tuo **username esatto** in gioco.\n\nAppena me lo dai, ti dico subito:\n1. Il tuo rank attuale e l'elo.\n2. Le tue civiltà più forti (e quelle da evitare!).\n3. Gli errori ricorrenti da correggere.\n\nIncolla pure i dati qui sotto, sono tutto orecchi! 👂",
     "created_at": "2026-12-15T19:11:24.19+00:00"
+  },
+  {
+    "id": "4dd3de72-f524-4c5a-8ce7-59a20743de33",
+    "user_nickname": "nabbo",
+    "prompt": "Qual è la migliore strategia per un Feudal All-In aggressivo in AoE4?",
+    "reply": "Ehi campione! 🏹 Il Feudal All-In è l'arte di colpire quando l'avversario è più debole, ma attenzione: in AoE4 non è un \"punch-up\" da Dark Age, serve timing chirurgico. La chiave è il **power spike** tra i 3:30 e i 4:30. Non sprecare risorse in unità pesanti troppo presto; punta su una massa di unità leggere e veloci (come Arcieri o Cavalieri, a seconda della civ) per sovraccaricare la difesa nemica prima che lui raggiunga la Castle Age. Ricorda: se non hai il map control, il tuo All-In fallirà. Usa l'harassment in Dark Age per ritardare la sua economia, poi sfonda. E se vuoi dati precisi su chi vince di più in generale, sappi che i **Vikings** dominano con un win rate del **58.5%**, seguiti dalla **Dinastia Jin** al **55.3%**. Ma per un All-In puro, la velocità è tutto! GG se esegui bene!",
+    "created_at": "2026-12-18T14:27:13.66+00:00"
+  },
+  {
+    "id": "14db25dd-6c5a-4e2e-95ad-208a3e717ab5",
+    "user_nickname": "nabbo",
+    "prompt": "Vorrei una guida strategica per una mappa di AoE4!",
+    "reply": "Eccellente! Sei nel posto giusto per dominare la mappa. 🗺️\n\nPer darti la guida strategica perfetta, ho bisogno di due informazioni cruciali, perché l'apertura cambia radicalmente in base al terreno e alla civiltà che controlli:\n\n1. **Quale mappa** vuoi affrontare? (Es. *Dry Arabia*, *Four Lakes*, *Hideout*, *Prairie*, *Baltic*, *Gorge*, *Lipany*, *Oasis*...)\n2. **Con quale civiltà** giocherai? (Es. *Dinastia Jin*, *Mongoli*, *Sacro Romano Impero*, *Lancaster*, *Maliani*...)\n\nUna volta che mi dici questi due dettagli, ti spiegherò esattamente dove piazzare i tuoi **Villi**, come gestire il *map control* iniziale e quali unità usare per l'*harassment* o la difesa. Non indovino a caso: voglio che tu entri in partita con un piano solido! 🎯",
+    "created_at": "2026-12-18T19:29:00.45+00:00"
+  },
+  {
+    "id": "5e6befb3-fb20-4fcb-acd3-154a1724fffa",
+    "user_nickname": "nabbo",
+    "prompt": "Voglio alture mongole",
+    "reply": "Ah, le **Alture Mongole**! Mappa iconica, perfetta per chi sa gestire il *map control* e l'*harassment*. 🐎\n\nQui la mobilità è tutto. I Mongoli sono la civiltà naturale per questa mappa, ma anche la Dinastia Jin può dominare con i suoi Villaggi a Cavallo. Ti do la strategia chiave per i **Mongoli**, che sono i padroni di casa qui:\n\n1. **Apertura (Dark Age):** Inizia vicino a un affioramento roccioso per il bonus economico. Usa il **Khan** per spostare l'accampamento verso il centro o verso le risorse nemiche. Non restare fermo!\n2. **Harassment:** Con i **Mangudai** (Feudal Age), non attaccare la base nemica direttamente. Usa il *hit-and-run*: colpisci i Villi nemici mentre raccolgono, poi scappa. Questo costringe l'avversario a spendere oro per unità di difesa, rallentando la sua economia.\n3. **Map Control:** Sposta l'accampamento mongolo più volte. Ogni spostamento ti dà un bonus economico e ti permette di saccheggiare edifici nemici se sono scoperti.\n4. **Power Spike:** In Castle Age",
+    "created_at": "2026-12-18T19:29:27.275+00:00"
+  },
+  {
+    "id": "de3a40c9-039b-498b-a829-7dd67e79a30d",
+    "user_nickname": "nabbo",
+    "prompt": "Qual è la strategia migliore per una Fast Castle sicura ed efficace?",
+    "reply": "Ottima domanda! La **Fast Castle** è il cuore della macro in AoE4: ti permette di sbloccare l'Età del Castello prima, dominare l'economia e schiacciare l'avversario con unità più forti prima che lui possa reagire. \n\nEcco il segreto per una Fast Castle *sicura* ed *efficace*:\n\n1. **Micro Perfetto nei Villi**: Non lasciare mai un Villo incustodito. Usa il micro per proteggere i Villi dai raid nemici (soprattutto in Dark Age e Feudale). Un Villo perso = 100 oro perso = ritardo di 30-45 secondi.\n2. **Timing Preciso**: Punta a raggiungere l'Età del Castello tra i **6:30 e i 7:30**. Se arrivi prima, sei troppo aggressivo e rischi di essere punito; se arrivi dopo, hai perso il vantaggio economico.\n3. **Difesa Economica**: Costruisci una Torre o un Muro vicino alla tua base economica per scoraggiare l'harassment. Non spendere oro in unità offensive finché non hai la sicurezza economica.\n4. **Sfrutta il Power Spike**: Appena entri nel Castello, produci immediatamente le tue unità counter (es. A",
+    "created_at": "2026-12-18T19:35:28.253+00:00"
   }
 ]
